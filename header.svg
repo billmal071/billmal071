@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Williams Malachy, software engineer: payments, backend and cloud infrastructure">
+  <style>
+    .bg{fill:#0d1117}.name{fill:#f0f6fc}.sub{fill:#c9d1d9}.mut{fill:#8b949e}.line{stroke:#30363d}
+    @media (prefers-color-scheme: light){.bg{fill:#f6f8fa}.name{fill:#1f2328}.sub{fill:#424a53}.mut{fill:#59636e}.line{stroke:#d0d7de}}
+    .sans{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  </style>
+  <rect class="bg" width="900" height="260" rx="14"/>
+  <rect class="line" x="0.5" y="0.5" width="899" height="259" rx="13.5" fill="none"/>
+  <!-- flat colour blocks -->
+  <rect x="44" y="40" width="46" height="10" rx="5" fill="#2dd4bf"/>
+  <rect x="98" y="40" width="26" height="10" rx="5" fill="#fbbf24"/>
+  <rect x="132" y="40" width="14" height="10" rx="5" fill="#f87171"/>
+  <text class="name sans" x="42" y="116" font-size="58" font-weight="800">Williams Malachy</text>
+  <text class="sub sans" x="44" y="156" font-size="23">Software engineer. Payments, backend, cloud infrastructure.</text>
+  <line class="line" x1="44" y1="186" x2="856" y2="186" stroke-width="1"/>
+  <g class="mono" font-size="15">
+    <text class="mut" x="44" y="222">Lagos, Nigeria</text>
+    <text class="mut" x="190" y="222">Java · TypeScript · Go · Python · Rust</text>
+    <text x="560" y="222" fill="#2dd4bf">● open to Software Engineering roles</text>
+  </g>
+  <!-- pipeline motif -->
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <rect x="620" y="52" width="60" height="40" rx="8" stroke="#2dd4bf"/>
+    <rect x="708" y="52" width="60" height="40" rx="8" stroke="#fbbf24"/>
+    <rect x="796" y="52" width="60" height="40" rx="8" stroke="#f87171"/>
+    <path d="M684 72h20M772 72h20" stroke="#8b949e"/>
+    <path d="M788 66l8 6-8 6" stroke="#8b949e"/>
+  </g>
+  <g class="mono" font-size="12" text-anchor="middle">
+    <text x="650" y="76" fill="#2dd4bf">build</text>
+    <text x="738" y="76" fill="#fbbf24">verify</text>
+    <text x="826" y="76" fill="#f87171">ship</text>
+  </g>
+</svg>
